@@ -182,7 +182,7 @@ export default function DashboardPage() {
                                     <div className="flex items-start justify-between mb-2">
                                         <div className="flex items-center gap-2">
                                             <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${interview.type.includes('AI') ? 'bg-violet-500/20' :
-                                                    interview.type.includes('Peer') ? 'bg-cyan-500/20' : 'bg-green-500/20'
+                                                interview.type.includes('Peer') ? 'bg-cyan-500/20' : 'bg-green-500/20'
                                                 }`}>
                                                 {interview.type.includes('AI') ? (
                                                     <Zap className="w-4 h-4 text-violet-400" />
@@ -275,8 +275,8 @@ export default function DashboardPage() {
                                 <div
                                     key={achievement.id}
                                     className={`p-4 rounded-xl text-center transition-all ${achievement.earned
-                                            ? 'bg-gradient-to-br from-yellow-500/10 to-orange-500/10 border border-yellow-500/20'
-                                            : 'bg-[hsl(217,33%,17%)] border border-white/5 opacity-50'
+                                        ? 'bg-gradient-to-br from-yellow-500/10 to-orange-500/10 border border-yellow-500/20'
+                                        : 'bg-[hsl(217,33%,17%)] border border-white/5 opacity-50'
                                         }`}
                                 >
                                     <div className="text-2xl mb-1">{achievement.icon}</div>
@@ -324,6 +324,28 @@ export default function DashboardPage() {
                                 to structure your responses clearly. This helps interviewers follow your story and understand your contributions.
                             </p>
                         </div>
+                    </div>
+                </div>
+
+                {/* Motivation Section */}
+                <div className="p-6 rounded-2xl bg-gradient-to-r from-green-500/10 to-emerald-500/10 border border-green-500/20">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div className="flex items-center gap-4">
+                            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center">
+                                <Trophy className="w-7 h-7 text-white" />
+                            </div>
+                            <div>
+                                <h4 className="text-lg font-semibold text-white">You&apos;re doing great! 🎉</h4>
+                                <p className="text-gray-400">You&apos;ve completed 24 interviews this month. Keep up the momentum!</p>
+                            </div>
+                        </div>
+                        <Link
+                            href="/analytics"
+                            className="flex items-center gap-2 px-5 py-2.5 bg-green-500/20 text-green-400 font-medium rounded-xl hover:bg-green-500/30 transition-colors"
+                        >
+                            <TrendingUp className="w-4 h-4" />
+                            View Progress
+                        </Link>
                     </div>
                 </div>
             </div>
