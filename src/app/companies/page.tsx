@@ -194,14 +194,14 @@ export default function CompaniesPage() {
                     {/* Company List - Left Side */}
                     <div className="w-full lg:w-80 xl:w-96 flex-shrink-0">
                         {/* Search */}
-                        <div className="relative mb-4">
-                            <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" />
+                        <div className="relative mb-4 group">
+                            <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400 group-focus-within:text-violet-400 transition-colors" />
                             <input
                                 type="text"
                                 value={searchQuery}
                                 onChange={(e) => setSearchQuery(e.target.value)}
                                 placeholder="Search companies..."
-                                className="w-full pl-12 pr-4 py-3 bg-[hsl(217,33%,14%)] border border-white/10 rounded-xl text-white placeholder-gray-500 outline-none focus:border-violet-500/50 transition-colors"
+                                className="w-full pl-12 pr-4 py-3.5 bg-[hsl(217,33%,14%)] border border-white/10 rounded-xl text-white placeholder-gray-500 outline-none focus:border-violet-500/50 focus:shadow-lg focus:shadow-violet-500/10 transition-all"
                             />
                         </div>
 
@@ -211,13 +211,13 @@ export default function CompaniesPage() {
                                 <button
                                     key={company.id}
                                     onClick={() => setSelectedCompany(company)}
-                                    className={`w-full p-3 rounded-xl border text-left transition-all ${selectedCompany?.id === company.id
-                                        ? 'bg-violet-500/10 border-violet-500/50'
-                                        : 'bg-[hsl(217,33%,14%)] border-white/5 hover:border-white/20'
+                                    className={`w-full p-4 rounded-xl border text-left transition-all duration-200 ${selectedCompany?.id === company.id
+                                        ? 'bg-violet-500/10 border-violet-500/50 shadow-lg shadow-violet-500/10'
+                                        : 'bg-[hsl(217,33%,14%)] border-white/5 hover:border-white/20 hover:bg-[hsl(217,33%,15%)]'
                                         }`}
                                 >
                                     <div className="flex items-center gap-3">
-                                        <div className="w-10 h-10 rounded-lg bg-[hsl(217,33%,20%)] flex items-center justify-center text-xl flex-shrink-0">
+                                        <div className={`w-11 h-11 rounded-xl ${selectedCompany?.id === company.id ? 'bg-violet-500/20' : 'bg-[hsl(217,33%,20%)]'} flex items-center justify-center text-xl flex-shrink-0 transition-colors`}>
                                             {company.logo}
                                         </div>
                                         <div className="flex-1 min-w-0">

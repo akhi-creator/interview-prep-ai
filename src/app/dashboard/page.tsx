@@ -71,45 +71,45 @@ export default function DashboardPage() {
 
                 {/* Stats Grid */}
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-                    <div className="p-4 sm:p-5 rounded-2xl bg-[hsl(217,33%,14%)] border border-white/5">
+                    <div className="p-4 sm:p-5 rounded-2xl bg-[hsl(217,33%,14%)] border border-white/5 hover:border-violet-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-violet-500/5 hover:-translate-y-0.5 group">
                         <div className="flex items-center justify-between mb-2 sm:mb-3">
-                            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-violet-500/20 flex items-center justify-center">
+                            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-violet-500/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                                 <TrendingUp className="w-4 h-4 sm:w-5 sm:h-5 text-violet-400" />
                             </div>
-                            <span className="text-xs text-green-400 font-medium">+12%</span>
+                            <span className="text-xs text-green-400 font-medium bg-green-500/10 px-2 py-0.5 rounded-full">+12%</span>
                         </div>
                         <div className="text-xl sm:text-2xl font-bold text-white">{user?.averageScore}%</div>
                         <div className="text-xs sm:text-sm text-gray-500">Average Score</div>
                     </div>
 
-                    <div className="p-4 sm:p-5 rounded-2xl bg-[hsl(217,33%,14%)] border border-white/5">
+                    <div className="p-4 sm:p-5 rounded-2xl bg-[hsl(217,33%,14%)] border border-white/5 hover:border-cyan-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/5 hover:-translate-y-0.5 group">
                         <div className="flex items-center justify-between mb-2 sm:mb-3">
-                            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-cyan-500/20 flex items-center justify-center">
+                            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-cyan-500/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                                 <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5 text-cyan-400" />
                             </div>
-                            <span className="text-xs text-green-400 font-medium">+3</span>
+                            <span className="text-xs text-green-400 font-medium bg-green-500/10 px-2 py-0.5 rounded-full">+3</span>
                         </div>
                         <div className="text-xl sm:text-2xl font-bold text-white">{user?.interviewsCompleted}</div>
                         <div className="text-xs sm:text-sm text-gray-500">Interviews</div>
                     </div>
 
-                    <div className="p-4 sm:p-5 rounded-2xl bg-[hsl(217,33%,14%)] border border-white/5">
+                    <div className="p-4 sm:p-5 rounded-2xl bg-[hsl(217,33%,14%)] border border-white/5 hover:border-orange-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-orange-500/5 hover:-translate-y-0.5 group">
                         <div className="flex items-center justify-between mb-2 sm:mb-3">
-                            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-orange-500/20 flex items-center justify-center">
+                            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-orange-500/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                                 <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-orange-400" />
                             </div>
-                            <span className="text-xs text-orange-400 font-medium">🔥 Hot!</span>
+                            <span className="text-xs text-orange-400 font-medium bg-orange-500/10 px-2 py-0.5 rounded-full">🔥 Hot!</span>
                         </div>
                         <div className="text-xl sm:text-2xl font-bold text-white">{user?.streak} Days</div>
                         <div className="text-xs sm:text-sm text-gray-500">Current Streak</div>
                     </div>
 
-                    <div className="p-4 sm:p-5 rounded-2xl bg-[hsl(217,33%,14%)] border border-white/5">
+                    <div className="p-4 sm:p-5 rounded-2xl bg-[hsl(217,33%,14%)] border border-white/5 hover:border-green-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-green-500/5 hover:-translate-y-0.5 group">
                         <div className="flex items-center justify-between mb-2 sm:mb-3">
-                            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-green-500/20 flex items-center justify-center">
+                            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-green-500/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                                 <Target className="w-4 h-4 sm:w-5 sm:h-5 text-green-400" />
                             </div>
-                            <span className="text-xs text-gray-400">Goal: 100</span>
+                            <span className="text-xs text-gray-400 bg-gray-500/10 px-2 py-0.5 rounded-full">Goal: 100</span>
                         </div>
                         <div className="text-xl sm:text-2xl font-bold text-white">156</div>
                         <div className="text-xs sm:text-sm text-gray-500">Questions Practiced</div>

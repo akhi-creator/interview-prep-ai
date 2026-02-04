@@ -14,7 +14,7 @@ export function Header({ title, showSearch = true }: HeaderProps) {
     const unreadCount = notifications.filter(n => !n.read).length;
 
     return (
-        <header className="sticky top-0 z-30 bg-[hsl(222,47%,11%)]/95 backdrop-blur-xl border-b border-[hsl(217,33%,25%)]">
+        <header className="sticky top-0 z-30 bg-[hsl(222,47%,11%)]/90 backdrop-blur-2xl border-b border-white/5 shadow-lg shadow-black/10">
             <div className="flex items-center justify-between h-16 px-4 md:px-6">
                 {/* Left side */}
                 <div className="flex items-center gap-4 flex-shrink-0">

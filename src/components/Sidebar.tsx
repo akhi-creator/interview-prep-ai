@@ -47,18 +47,16 @@ export function Sidebar() {
     return (
         <>
             {/* Mobile overlay */}
-            {sidebarOpen && (
-                <div
-                    className="fixed inset-0 bg-black/60 z-40 lg:hidden"
-                    onClick={() => setSidebarOpen(false)}
-                />
-            )}
+            <div
+                className={`fixed inset-0 bg-black/70 backdrop-blur-sm z-40 lg:hidden transition-opacity duration-300 ${sidebarOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
+                onClick={() => setSidebarOpen(false)}
+            />
 
             {/* Sidebar */}
             <aside
-                className={`fixed left-0 top-0 z-50 h-screen transition-transform duration-300 ease-in-out
-                    ${sidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}
-                    w-72 bg-[hsl(217,33%,14%)] border-r border-[hsl(217,33%,25%)] overflow-hidden`}
+                className={`fixed left-0 top-0 z-50 h-screen transition-all duration-300 ease-out
+                    ${sidebarOpen ? 'translate-x-0 shadow-2xl shadow-black/50' : '-translate-x-full lg:translate-x-0 lg:shadow-none'}
+                    w-72 bg-[hsl(217,33%,14%)] border-r border-[hsl(217,33%,25%)]/50 overflow-hidden`}
             >
                 <div className="flex flex-col h-full">
                     {/* Logo Header */}
